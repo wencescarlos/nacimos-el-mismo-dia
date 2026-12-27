@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nacimos-el-mismo-dia.wencescarlos.workers.dev/sitemap.xml
