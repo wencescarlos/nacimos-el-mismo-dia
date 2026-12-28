@@ -19,6 +19,7 @@ Es una web estática con un pequeño contador de visitas. No necesita compilaci�
 | `public/mapa.js` | Mapa del mundo y nacimientos por país, 1950-2036 |
 | `public/curioso.js` | Sección «Curiosidades sobre ti»: la fila, el reloj y los animales. Se carga al abrirla o al crear una imagen |
 | `public/signo.js` | Sección «Tu signo»: constelaciones, planetas, ascendente y horóscopo chino. Se carga al abrirla o al crear una imagen |
+| `public/tarjetas.js` | Modelos del creador de imágenes: globos, foto, invitación, diploma, recibo y otros. Se carga al abrirlo |
 | `public/portada-redes.jpg` | Imagen que se ve al compartir el enlace (`portada.png` es la anterior; se conserva para enlaces ya compartidos) |
 | `public/24-de-junio.html`… y `public/dias.html` | Una página por cada día del año y su índice. No se editan a mano: las crea `node scripts/dias.mjs` |
 | `public/404.html`, `public/_headers` | Página de error (la crea el script) y cabeceras de seguridad y caché |
